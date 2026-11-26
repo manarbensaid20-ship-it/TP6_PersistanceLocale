@@ -1,0 +1,9 @@
+{
+  "patients": [
+    { "id": "p001", "nom": "Ben Ali", "prenom": "Sami", "age": 42 },
+    { "id": "p002", "nom": "Trabelsi", "prenom": "Amira", "age": 29 },
+    { "id": "p003", "nom": "Mansour", "prenom": "Youssef", "age": 56 },
+    { "id": "p004", "nom": "Jaziri", "prenom": "Ines", "age": 35 },
+    { "id": "p005", "nom": "Gharbi", "prenom": "Nour", "age": 21 }
+  ]
+}
